@@ -1,0 +1,8 @@
+pandas==2.3.1
+plotly==6.2.0
+streamlit==1.47.1
+sqlalchemy==2.0.42
+psycopg2-binary==2.9.10
+pydantic==2.11.7
+pytest==8.4.1
+
